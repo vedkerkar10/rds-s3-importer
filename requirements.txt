@@ -1,0 +1,9 @@
+boto3
+fastapi
+uvicorn[standard]
+pandas
+pyarrow
+Faker
+SQLAlchemy
+pymysql
+python-dotenv
